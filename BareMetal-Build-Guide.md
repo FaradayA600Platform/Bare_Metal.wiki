@@ -14,7 +14,9 @@ Step2:
 #make menuconfig
 
 Customize the test items by using the configuration system, if needed. Users can choose “Faraday SOC IP Tests” to enter the sub-menu, and select the test items.
+
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-2-1.png)
+
 
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-2-2.png)
 
