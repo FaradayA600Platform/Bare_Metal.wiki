@@ -8,20 +8,25 @@ Step1:
 Load the default CPU/memory/IP test settings
 
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-1.png)
+
 Step2:
 
 #make menuconfig
 
 Customize the test items by using the configuration system, if needed. Users can choose “Faraday SOC IP Tests” to enter the sub-menu, and select the test items.
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-2-1.png)
+
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-2-2.png)
+
 
 Step3:
 
 #make
 
 Place the output files in “$TOP_DIR/output”.
+
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-3.png)
+
 
 Step4 : Setup terminal:
 
@@ -30,6 +35,7 @@ Port : Depend on user’s env.
 other setting : as below
 
 ![](https://github.com/FaradayA600Platform/A600/blob/main/nonos-4.png)
+
 Step5 : Load Image by ARM-compatible ICE
 
 For communication between the host computer and the target system uses ARM-compatible ICE, such as CodeViser from J&D Tech. Users need a USB cable to connect the USB port connector on the ARM-compatible ICE to the USB port on the host PC.
