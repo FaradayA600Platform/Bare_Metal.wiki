@@ -1,6 +1,9 @@
 Welcome to the Bare_Metal wiki!
-Welcome to the Bare_Metal wiki!
+
 Please follow the steps to build
+
+Toolchian
+Download from Linaro website: gcc-linaro-5.4.1-2017.05-x86_64_aarch64-elf.tar.xz
 
 Step1:
 
